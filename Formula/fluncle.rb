@@ -16,28 +16,28 @@ class Fluncle < Formula
   # sanctions exactly one em dash (the `Artist — Title` tracklist separator).
   desc "Drum & bass bangers from another dimension: the Fluncle CLI"
   homepage "https://www.fluncle.com"
-  version "0.298.0"
+  version "0.299.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/mauricekleine/fluncle/releases/download/v#{version}/fluncle-darwin-arm64"
-      sha256 "7fa6e321da97370d1b743289142fdeee76724942392024c321eed0d14a9f9b75"
+      sha256 "7b6de3d201ff216253ef366a40d2bbed9046e4dd88c40f36fdf77dde703b8c3b"
     end
     on_intel do
       url "https://github.com/mauricekleine/fluncle/releases/download/v#{version}/fluncle-darwin-x64"
-      sha256 "2bfa563d67fd5c8106ccd8cfd08b5f955bf584766bd9290a1ee3c3f36066cb9f"
+      sha256 "36213ea6bfeebae845e124eb324bf1f62b4cda118ee723e76999a5f50c3bf2e1"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/mauricekleine/fluncle/releases/download/v#{version}/fluncle-linux-arm64"
-      sha256 "3100516c96c765f020bd98af7973b2f981cd613295d88f3d1c0ccfee41812900"
+      sha256 "610ea0ec382c1c390b75975d5748e501d881df43cc7c7dc97eefb9d7ff627bab"
     end
     on_intel do
       url "https://github.com/mauricekleine/fluncle/releases/download/v#{version}/fluncle-linux-x64"
-      sha256 "360c9b7110bab8610362a0b7805692dccaf0fffd43ff98d8c1debd3c49feb0d6"
+      sha256 "a0c443d4c67d235d1e9a4a1b4640a82f7aa0cf5b724d8d4e8a6b302a3f4e2521"
     end
   end
 
